@@ -1,0 +1,27 @@
+name: "Open Horizon Agent"
+description: "Install and configure the Open Horizon Agent to connect to a Management Hub"
+version: "1.0.0"
+slug: "open_horizon_agent"
+init: false
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+startup: services
+boot: auto
+options:
+  hzn_exchange_url: ""
+  hzn_fss_cssurl: ""
+  hzn_org_id: ""
+  hzn_exchange_user_auth: ""
+  hzn_node_id: ""
+  agent_install_url: "https://github.com/open-horizon/anax/releases/latest/download/agent-install.sh"
+schema:
+  hzn_exchange_url: str
+  hzn_fss_cssurl: str
+  hzn_org_id: str
+  hzn_exchange_user_auth: password
+  hzn_node_id: str
+  agent_install_url: url
